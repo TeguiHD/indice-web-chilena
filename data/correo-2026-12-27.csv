@@ -1,0 +1,708 @@
+﻿dominio,dmarc_2026-11-24,dmarc_2026-12-27
+academia.cl,none,none
+aduana.cl,none,none
+agcid.gob.cl,sin registro,sin registro
+agenciaeducacion.cl,quarantine,quarantine
+andacollochile.cl,sin registro,sin registro
+angol.cl,sin registro,sin registro
+anid.cl,none,none
+araucaniasur.cl,sin registro,sin registro
+armada.cl,reject,reject
+atta.gov.cl,quarantine,quarantine
+bienesnacionales.cl,sin registro,sin registro
+buin.cl,quarantine,quarantine
+cabrero.cl,reject,reject
+cajbiobio.cl,quarantine,quarantine
+cajmetro.cl,quarantine,quarantine
+cajta.cl,sin registro,sin registro
+cajval.cl,quarantine,quarantine
+caldera.cl,sin registro,sin registro
+caleradetango.cl,sin registro,sin registro
+calvomackenna.cl,none,none
+canela.cl,reject,reject
+capredena.gob.cl,quarantine,quarantine
+carabineros.cl,quarantine,quarantine
+carahue.cl,reject,reject
+cauquenes.cl,none,none
+cchen.cl,reject,reject
+cde.cl,quarantine,quarantine
+cenabast.cl,none,none
+cerronavia.cl,sin registro,sin registro
+chanco.cl,reject,reject
+chiguayante.cl,sin registro,sin registro
+chilechico.cl,quarantine,quarantine
+chilecompra.cl,none,none
+chilevalora.gob.cl,sin registro,sin registro
+chillanviejo.cl,reject,reject
+ciren.cl,reject,reject
+cisterna.cl,none,none
+cmfchile.cl,reject,reject
+cnachile.cl,reject,reject
+cne.cl,reject,reject
+cned.cl,none,none
+cnr.gob.cl,quarantine,reject
+cntv.cl,none,none
+cochilco.cl,quarantine,quarantine
+colina.cl,reject,reject
+coltauco.cl,sin registro,sin registro
+comision38bis.gob.cl,sin registro,sin registro
+complejohospitalariosanjose.cl,none,none
+comunademaule.cl,none,none
+comunalagoverde.cl,none,none
+comunaparedones.cl,sin registro,sin registro
+conadi.gob.cl,sin registro,sin registro
+conaf.cl,reject,reject
+concepcion.cl,reject,reject
+conchali.cl,none,none
+concon.cl,sin registro,sin registro
+consejoderectores.cl,none,none
+constitucion.cl,quarantine,quarantine
+contulmo.cl,sin registro,sin registro
+copiapo.cl,sin registro,sin registro
+corfo.gob.cl,quarantine,quarantine
+coronel.cl,none,none
+coyhaique.cl,quarantine,none
+crsoriente.cl,quarantine,quarantine
+cultura.gob.cl,quarantine,quarantine
+curacodevelez.cl,sin registro,sin registro
+curarrehue.cl,reject,reject
+curepto.cl,none,none
+curico.cl,none,none
+dedecon.cl,quarantine,quarantine
+defensa.cl,quarantine,quarantine
+defensacivil.cl,none,none
+derechoshumanos.gob.cl,sin registro,sin registro
+dgac.gob.cl,reject,reject
+dgmn.cl,sin registro,sin registro
+dicrep.gob.cl,none,none
+difrol.cl,none,none
+dipreca.gob.cl,none,none
+dipres.cl,quarantine,quarantine
+directemar.cl,quarantine,quarantine
+dpp.cl,reject,reject
+dpp.gob.cl,sin registro,sin registro
+dpr.gob.cl,sin registro,sin registro
+dt.gob.cl,quarantine,quarantine
+ecentral.cl,none,none
+economia.gob.cl,reject,reject
+educacionpublica.cl,quarantine,quarantine
+edupub.cl,sin registro,sin registro
+ejercito.cl,quarantine,quarantine
+elquisco.cl,reject,reject
+eltabo.cl,none,none
+emco.mil.cl,reject,reject
+empedrado.cl,none,none
+energia.gob.cl,quarantine,quarantine
+fach.mil.cl,quarantine,quarantine
+felixbulnes.cl,none,none
+fia.cl,quarantine,quarantine
+finis.cl,quarantine,quarantine
+fne.gob.cl,quarantine,quarantine
+fonasa.gob.cl,sin registro,sin registro
+fosis.gob.cl,reject,reject
+fucoa.cl,none,none
+futaleufu.cl,sin registro,sin registro
+galvarinochile.cl,sin registro,sin registro
+gendarmeria.gob.cl,none,none
+gob.cl,none,none
+gobiernointerior.gob.cl,sin registro,sin registro
+gobiernosantiago.cl,reject,reject
+gobiernovalparaiso.cl,quarantine,quarantine
+goreantofagasta.cl,reject,reject
+gorearaucania.cl,sin registro,sin registro
+gorearicayparinacota.cl,none,none
+goreatacama.cl,reject,reject
+goreaysen.cl,reject,reject
+gorebiobio.cl,reject,reject
+gorecoquimbo.cl,reject,reject
+goredelosrios.cl,quarantine,quarantine
+goredenuble.cl,none,none
+goreloslagos.cl,quarantine,quarantine
+goremagallanes.cl,quarantine,quarantine
+goremaule.cl,sin registro,sin registro
+goreohiggins.cl,sin registro,sin registro
+goretarapaca.gov.cl,quarantine,sin registro
+hacienda.cl,reject,reject
+hbvaldivia.cl,sin registro,sin registro
+hcsba.cl,none,none
+hcv.cl,quarantine,quarantine
+hep.cl,none,none
+hhha.cl,sin registro,sin registro
+hijuelas.cl,quarantine,quarantine
+hjnc.cl,sin registro,sin registro
+hospitaladrianacousino.cl,sin registro,sin registro
+hospitalangol.cl,none,none
+hospitalantofagasta.gob.cl,sin registro,sin registro
+hospitalbarrosluco.gob.cl,sin registro,sin registro
+hospitalbaseosorno.cl,sin registro,sin registro
+hospitalcalama.gob.cl,none,none
+hospitalcarlosvanburen.cl,none,none
+hospitalcastro.gob.cl,reject,reject
+hospitalclinicomagallanes.cl,none,none
+hospitalcopiapo.cl,none,none
+hospitalcoquimbo.cl,none,none
+hospitalcoyhaique.cl,sin registro,sin registro
+hospitalcurico.gob.cl,sin registro,sin registro
+hospitaldechillan.cl,none,none
+hospitaldecoronel.cl,sin registro,sin registro
+hospitaldelinares.gob.cl,sin registro,sin registro
+hospitaldelosandes.cl,sin registro,sin registro
+hospitaldelota.cl,sin registro,sin registro
+hospitaldemelipilla.cl,quarantine,quarantine
+hospitaldeovalle.gob.cl,sin registro,sin registro
+hospitalderengo.cl,none,none
+hospitaldetalca.gob.cl,sin registro,sin registro
+hospitaldetome.cl,none,none
+hospitalelcarmen.cl,quarantine,quarantine
+hospitalelpino.cl,none,none
+hospitalfrancoravera.cl,sin registro,sin registro
+hospitalfricke.gob.cl,sin registro,sin registro
+hospitaliquique.cl,sin registro,sin registro
+hospitallaflorida.cl,sin registro,sin registro
+hospitallashigueras.cl,reject,reject
+hospitallosangeles.cl,none,none
+hospitalprovincialdelhuasco.cl,sin registro,sin registro
+hospitalpuertoaysen.cl,none,none
+hospitalpuertomontt.gob.cl,none,none
+hospitalquillotapetorca.cl,sin registro,sin registro
+hospitalquilpue.cl,sin registro,sin registro
+hospitalregional.cl,sin registro,sin registro
+hospitalsancamilo.cl,none,none
+hospitalsancarlos.cl,none,none
+hospitalsanfernando.cl,sin registro,sin registro
+hospitalsanjosedemaipo.cl,sin registro,sin registro
+hospitalsantacruz.cl,sin registro,sin registro
+hospitalserena.cl,none,none
+hospitalsoterodelrio.cl,sin registro,sin registro
+hospitalvictoria.cl,sin registro,sin registro
+hpcordillera.cl,sin registro,sin registro
+hph.cl,reject,reject
+hrrio.cl,none,none
+hsalvador.cl,quarantine,quarantine
+hualane.cl,none,none
+hualpenciudad.cl,none,none
+huechuraba.cl,reject,reject
+imb.cl,sin registro,sin registro
+imcabodehornos.cl,quarantine,quarantine
+imcolchane.cl,none,none
+imda.gob.cl,quarantine,quarantine
+imfreirina.cl,none,none
+imhuara.cl,none,none
+imhuasco.cl,none,none
+imme.cl,none,none
+impa.gob.cl,sin registro,sin registro
+impanquehue.cl,sin registro,sin registro
+imputre.cl,sin registro,sin registro
+imsanjavier.cl,none,none
+imsantamaria.cl,none,none
+imtocopilla.cl,reject,reject
+imvallenar.gob.cl,none,none
+inacap.cl,quarantine,quarantine
+inach.cl,sin registro,sin registro
+inapi.cl,reject,reject
+incancer.cl,sin registro,sin registro
+indap.gob.cl,sin registro,sin registro
+independencia.cl,quarantine,quarantine
+indespa.gob.cl,sin registro,sin registro
+ine.gob.cl,reject,reject
+infor.cl,reject,reject
+ingerchile.cl,sin registro,sin registro
+ingresa.cl,reject,reject
+inh.gob.cl,sin registro,sin registro
+inia.cl,reject,reject
+injuv.gob.cl,none,none
+inrpac.cl,none,none
+institutodeneurocirugia.cl,sin registro,sin registro
+interior.gob.cl,quarantine,quarantine
+intraumatologico.cl,quarantine,quarantine
+investchile.gob.cl,none,none
+ips.gob.cl,quarantine,quarantine
+isl.gob.cl,reject,reject
+islademaipo.cl,sin registro,sin registro
+ispch.cl,quarantine,quarantine
+jac.gob.cl,quarantine,quarantine
+junaeb.cl,quarantine,quarantine
+junji.cl,reject,reject
+lacalera.cl,none,none
+lacruz.cl,none,none
+laflorida.cl,reject,reject
+laligua.cl,none,none
+lampa.cl,reject,reject
+lareina.cl,sin registro,sin registro
+lascondes.cl,quarantine,quarantine
+laserena.cl,quarantine,quarantine
+lebu.cl,quarantine,quarantine
+limache.cl,sin registro,sin registro
+litueche.cl,none,none
+llanquihue.cl,reject,reject
+lobarnechea.cl,reject,reject
+loespejo.cl,none,none
+longavi.cl,reject,reject
+loprado.cl,sin registro,sin registro
+losandes.cl,quarantine,quarantine
+losangeles.cl,quarantine,quarantine
+lota.cl,sin registro,sin registro
+machali.cl,sin registro,sin registro
+maho.cl,none,none
+marchigue.cl,none,none
+mcerrillos.cl,quarantine,quarantine
+mcuracautin.cl,none,none
+mdonihue.cl,sin registro,sin registro
+mejillones.cl,reject,reject
+melipilla.cl,none,none
+midesof.gob.cl,sin registro,sin registro
+minagri.gob.cl,quarantine,quarantine
+minctci.gob.cl,sin registro,none
+mindep.cl,quarantine,quarantine
+mineduc.cl,quarantine,quarantine
+minjusticia.gob.cl,reject,reject
+minmineria.gob.cl,sin registro,sin registro
+minmujeryeg.gob.cl,none,none
+minrel.gob.cl,quarantine,quarantine
+minsal.cl,none,none
+minsegpres.gob.cl,quarantine,quarantine
+minsegpublica.cl,sin registro,sin registro
+mintrab.gob.cl,quarantine,quarantine
+minvu.cl,quarantine,quarantine
+minvu.gob.cl,none,none
+mlagunablanca.cl,none,none
+mlicanten.cl,none,reject
+mlonquimay.cl,reject,reject
+mma.gob.cl,sin registro,sin registro
+molina.cl,reject,reject
+mop.cl,sin registro,sin registro
+mop.gob.cl,sin registro,sin registro
+mostazal.cl,none,none
+mpencahue.cl,sin registro,sin registro
+mpeumo.cl,none,none
+mph.cl,none,none
+mpinto.cl,none,none
+mpitrufquen.cl,quarantine,quarantine
+mportezuelo.cl,none,none
+mpudahuel.cl,reject,reject
+mpuentealto.cl,reject,reject
+msgg.gob.cl,none,none
+mtraiguen.cl,none,none
+mtt.gob.cl,quarantine,quarantine
+muermos.cl,quarantine,quarantine
+munialgarrobo.cl,quarantine,quarantine
+munialtobiobio.cl,none,none
+munialtodelcarmen.cl,quarantine,quarantine
+muniancud.cl,reject,reject
+muniarauco.cl,none,none
+muniarica.cl,sin registro,sin registro
+muniaysen.gob.cl,sin registro,sin registro
+municallelarga.cl,sin registro,sin registro
+municamarones.cl,quarantine,quarantine
+municanete.cl,none,none
+municatemu.cl,none,none
+munichanaral.cl,sin registro,sin registro
+municholchol.cl,none,none
+munichue.cl,sin registro,sin registro
+municipalidadalhue.cl,sin registro,reject
+municipalidadantofagasta.cl,none,none
+municipalidadantuco.cl,none,none
+municipalidadcalama.cl,quarantine,quarantine
+municipalidadcalbuco.cl,reject,reject
+municipalidadcamina.cl,sin registro,sin registro
+municipalidadcartagena.cl,sin registro,none
+municipalidadcasablanca.cl,quarantine,quarantine
+municipalidadcastro.cl,none,none
+municipalidadchaiten.cl,none,none
+municipalidadchepica.cl,none,none
+municipalidadchillan.cl,sin registro,sin registro
+municipalidadchimbarongo.cl,none,none
+municipalidadchonchi.cl,none,none
+municipalidadcisnes.cl,reject,reject
+municipalidadcobquecura.cl,none,none
+municipalidadcolbun.cl,none,none
+municipalidadcollipulli.cl,none,none
+municipalidadcorral.cl,sin registro,sin registro
+municipalidadcuracavi.cl,none,none
+municipalidaddecodegua.cl,none,none
+municipalidaddelolol.cl,none,none
+municipalidaddeollague.cl,sin registro,sin registro
+municipalidaddepinto.cl,none,none
+municipalidaddepuyehue.cl,none,none
+municipalidaddetrehuaco.cl,none,none
+municipalidaddevalparaiso.cl,none,none
+municipalidadelbosque.cl,quarantine,quarantine
+municipalidadelcarmen.cl,reject,reject
+municipalidadgorbea.cl,none,none
+municipalidadgraneros.cl,none,none
+municipalidadhualaihue.cl,none,none
+municipalidadillapel.cl,sin registro,sin registro
+municipalidadlagoranco.cl,sin registro,sin registro
+municipalidadlagranja.cl,none,none
+municipalidadmaipu.cl,quarantine,quarantine
+municipalidadmelipeuco.cl,none,none
+municipalidadnancagua.cl,quarantine,quarantine
+municipalidadohiggins.cl,none,none
+municipalidadosorno.cl,sin registro,sin registro
+municipalidadpalena.cl,sin registro,sin registro
+municipalidadpanguipulli.cl,none,none
+municipalidadpica.cl,none,none
+municipalidadpucon.cl,quarantine,quarantine
+municipalidadquilaco.cl,none,none
+municipalidadquilleco.cl,quarantine,quarantine
+municipalidadquinchao.cl,none,none
+municipalidadranquil.cl,sin registro,sin registro
+municipalidadrenaico.cl,sin registro,sin registro
+municipalidadrengo.cl,none,none
+municipalidadsanfernando.cl,none,none
+municipalidadsannicolas.cl,reject,reject
+municipalidadsanpablo.cl,sin registro,sin registro
+municipalidadsanramon.cl,sin registro,sin registro
+municipalidadsanrosendo.cl,sin registro,sin registro
+municipalidadsanvicente.cl,none,none
+municipalidadsierragorda.cl,none,none
+municipalidadtaltal.cl,quarantine,quarantine
+municipalidadtucapel.cl,quarantine,quarantine
+municipiocabildo.cl,none,none
+municipioiquique.cl,reject,reject
+municochamo.cl,reject,reject
+municochrane.cl,none,none
+municoelemu.cl,quarantine,quarantine
+municoihueco.cl,none,none
+municoinco.gob.cl,quarantine,quarantine
+municombarbala.cl,none,none
+municoquimbo.cl,reject,reject
+municunco.cl,sin registro,sin registro
+munidalcahue.cl,quarantine,quarantine
+munielmonte.cl,quarantine,quarantine
+muniercilla.cl,none,none
+muniflorida.cl,reject,reject
+munifreire.cl,sin registro,sin registro
+munifresia.cl,quarantine,quarantine
+munifrutillar.cl,sin registro,sin registro
+munifutrono.cl,none,none
+muniguaitecas.cl,none,none
+munihualqui.cl,reject,reject
+munijf.cl,sin registro,sin registro
+munilaestrella.cl,none,none
+munilahiguera.cl,sin registro,sin registro
+munilaja.cl,reject,reject
+munilanco.cl,quarantine,quarantine
+munilascabras.cl,reject,reject
+munilaunioninfo.com,sin registro,sin registro
+munilautaro.cl,quarantine,quarantine
+munilinares.cl,reject,reject
+muniloncoche.cl,none,none
+munilosalamos.gob.cl,none,none
+muniloslagos.cl,sin registro,sin registro
+munilossauces.cl,none,none
+munilosvilos.cl,none,none
+munilumaco.cl,reject,reject
+munimacul.cl,reject,reject
+munimafil.cl,reject,reject
+munimalloa.cl,none,none
+munimariquina.cl,none,none
+munimaullin.cl,sin registro,sin registro
+munimontepatria.cl,sin registro,sin registro
+munimulchen.cl,reject,reject
+muninatales.cl,none,none
+muninavidad.cl,quarantine,quarantine
+muninegrete.cl,none,none
+munininhue.gob.cl,none,none
+muniniquen.cl,quarantine,quarantine
+muninogales.cl,none,none
+muniolivar.cl,sin registro,sin registro
+muniolmue.cl,none,none
+muniovalle.gob.cl,none,none
+munipaihuano.cl,quarantine,quarantine
+munipaillaco.cl,none,none
+munipalmilla.cl,sin registro,sin registro
+munipapudo.cl,none,none
+munipedroaguirrecerda.gob.cl,sin registro,sin registro
+munipelluhue.cl,none,none
+munipemuco.cl,reject,reject
+muniperalillo.cl,quarantine,quarantine
+munipetorca.cl,none,none
+muniplacilla.cl,reject,reject
+muniporvenir.cl,quarantine,quarantine
+muniprimavera.cl,none,none
+munipuchuncavi.cl,sin registro,sin registro
+munipuertoctay.cl,none,none
+munipumanque.cl,none,none
+munipunitaqui.cl,none,none
+munipuqueldon.cl,none,none
+munipuren.cl,reject,reject
+muniqueilen.cl,none,none
+muniquellon.cl,reject,reject
+muniquemchi.cl,quarantine,quarantine
+muniquilicura.cl,quarantine,quarantine
+muniquilpue.gob.cl,reject,reject
+muniquintero.cl,reject,reject
+muniquirihue.cl,sin registro,sin registro
+munirancagua.gob.cl,reject,reject
+munirauco.cl,reject,reject
+munirinconada.cl,none,none
+muniriobueno.cl,reject,reject
+munirionegro.cl,none,none
+muniromeral.cl,reject,reject
+munisaavedra.cl,none,none
+munisancarlos.cl,none,none
+munisanesteban.cl,reject,reject
+munisanfelipe.cl,reject,reject
+munisanignacio.cl,quarantine,quarantine
+munisanpedro.gob.cl,sin registro,sin registro
+munisanrafael.cl,none,none
+munisantacruz.cl,quarantine,quarantine
+munispa.cl,none,none
+munistgo.cl,reject,reject
+munitalagante.cl,reject,reject
+muniteodoro.cl,reject,reject
+munitiltil.cl,reject,reject
+munitimaukel.cl,sin registro,sin registro
+munitirua.gob.cl,quarantine,quarantine
+munitorresdelpaine.cl,reject,reject
+munivaldivia.cl,none,none
+munivichuquen.cl,none,none
+munivicuna.cl,quarantine,quarantine
+munivillalemana.gob.cl,none,none
+munivillarrica.cl,none,none
+munivina.cl,none,none
+muniyerbasbuenas.cl,sin registro,sin registro
+munizapallar.cl,quarantine,quarantine
+munllayllay.cl,none,none
+nacimiento.cl,none,none
+nuevaimperial.cl,reject,reject
+nunoa.cl,reject,reject
+odepa.gob.cl,reject,reject
+padrelascasas.cl,none,none
+paine.cl,none,none
+parquemet.gob.cl,reject,reject
+parral.cl,sin registro,sin registro
+patrimoniocultural.gob.cl,quarantine,quarantine
+pdichile.cl,quarantine,quarantine
+pelarco.cl,none,none
+penaflor.cl,none,none
+penalolen.cl,reject,reject
+penco.cl,none,none
+perquenco.cl,sin registro,sin registro
+pichidegua.cl,none,none
+pichilemu.cl,reject,reject
+pintana.cl,reject,reject
+pirque.cl,sin registro,sin registro
+portalvisviri.cl,sin registro,sin registro
+previsionsocial.gob.cl,reject,reject
+prochile.gob.cl,quarantine,quarantine
+providencia.cl,quarantine,quarantine
+psiquiatrico.cl,reject,reject
+psiquiatricoputaendo.cl,sin registro,sin registro
+ptovaras.cl,reject,reject
+puertomontt.cl,quarantine,quarantine
+puntaarenas.cl,sin registro,sin registro
+purranque.cl,none,none
+putaendo.cl,quarantine,quarantine
+quillon.cl,quarantine,quarantine
+quillota.cl,none,none
+quintadetilcoco.cl,sin registro,sin registro
+quintanormal.cl,none,none
+rapanui.net,none,none
+recoleta.cl,quarantine,quarantine
+redsalud.gob.cl,sin registro,sin registro
+redsalud.gov.cl,sin registro,sin registro
+registrocivil.cl,quarantine,quarantine
+renca.cl,reject,reject
+requinoa.cl,quarantine,quarantine
+retiro.cl,none,none
+rioclaro.cl,none,none
+riohurtado.cl,none,none
+rioibanez.cl,reject,reject
+rioverde.cl,none,none
+saf.cl,sin registro,sin registro
+sag.gob.cl,quarantine,quarantine
+sagradafamilia.cl,none,none
+salamanca.cl,none,none
+saludarica.cl,sin registro,sin registro
+saludatacama.cl,sin registro,sin registro
+saludchiloe.cl,sin registro,sin registro
+saludiquique.cl,sin registro,sin registro
+saludohiggins.cl,none,none
+saludoriente.cl,none,none
+sanantonio.cl,reject,reject
+sanbernardo.cl,reject,reject
+sanclemente.cl,none,none
+sanfabian.cl,sin registro,sin registro
+sangregorio.cl,none,none
+sanjoaquin.cl,quarantine,quarantine
+sanjosedemaipo.cl,quarantine,quarantine
+sanjuandelacosta.cl,reject,reject
+sanmiguel.cl,none,none
+sanpedrodelapaz.cl,quarantine,quarantine
+santabarbara.cl,quarantine,quarantine
+santajuana.cl,reject,reject
+santodomingo.cl,none,none
+santotomas.cl,reject,reject
+scj.cl,none,none
+sea.gob.cl,sin registro,sin registro
+sec.cl,reject,reject
+senadis.gob.cl,sin registro,sin registro
+senama.gob.cl,none,none
+sename.cl,quarantine,quarantine
+senapred.cl,sin registro,sin registro
+sence.gob.cl,quarantine,quarantine
+senda.gob.cl,quarantine,quarantine
+sercotec.cl,reject,reject
+seremidesaludaysen.gov.cl,sin registro,sin registro
+seremidesaludbiobio.cl,reject,reject
+seremisalud4.gob.cl,sin registro,sin registro
+seremisalud6.gob.cl,sin registro,sin registro
+seremisaludatacama.cl,sin registro,sin registro
+seremisaludlosrios.cl,sin registro,sin registro
+sernac.cl,reject,reject
+sernageomin.cl,quarantine,quarantine
+sernameg.gob.cl,sin registro,sin registro
+sernapesca.cl,quarantine,quarantine
+sernatur.cl,reject,reject
+servel.cl,quarantine,quarantine
+serviciocivil.cl,none,none
+serviciodesaludaconcagua.cl,sin registro,sin registro
+serviciodesaludnuble.cl,reject,reject
+serviciomigraciones.cl,reject,reject
+servicioproteccion.gob.cl,sin registro,sin registro
+serviciosaludaysen.cl,sin registro,sin registro
+serviu.cl,sin registro,sin registro
+serviuantofagasta.cl,sin registro,sin registro
+serviuatacama.cl,sin registro,sin registro
+serviubiobio.cl,sin registro,sin registro
+serviuloslagos.cl,sin registro,sin registro
+sesuperior.cl,reject,reject
+shoa.cl,sin registro,sin registro
+sii.cl,quarantine,quarantine
+siss.gob.cl,quarantine,quarantine
+slepaconcagua.gob.cl,none,none
+slepantofagasta.gob.cl,sin registro,sin registro
+slepatacama.cl,reject,reject
+slepaysen.cl,sin registro,sin registro
+slepchacabuco.gob.cl,sin registro,sin registro
+slepchiloe.gob.cl,none,none
+slepchinchorro.gob.cl,sin registro,sin registro
+slepcostacentral.gob.cl,none,none
+slepdellitoral.gob.cl,sin registro,sin registro
+slepdelpino.gob.cl,sin registro,sin registro
+slepdelreloncavi.gob.cl,sin registro,sin registro
+slepelqui.gob.cl,sin registro,sin registro
+slepgm.cl,sin registro,sin registro
+slephangaroa.gob.cl,sin registro,sin registro
+slephuasco.gob.cl,sin registro,sin registro
+slepiquique.gob.cl,sin registro,sin registro
+sleplaquebrada.gob.cl,sin registro,sin registro
+sleplicancabur.cl,sin registro,sin registro
+slepllanquihue.gob.cl,sin registro,sin registro
+sleplosalamos.gob.cl,none,none
+sleplosandes.gob.cl,none,none
+sleploscerezos.gob.cl,sin registro,sin registro
+sleploscopihues.gob.cl,sin registro,sin registro
+sleploslibertadores.gob.cl,sin registro,sin registro
+sleplosparques.gob.cl,none,none
+sleplosvinedos.gob.cl,sin registro,sin registro
+slepmagallanes.cl,quarantine,quarantine
+slepmargamarga.gob.cl,sin registro,sin registro
+sleppetorca.gob.cl,none,none
+sleppuelche.gob.cl,sin registro,sin registro
+slepsantacorina.gob.cl,sin registro,sin registro
+slepsantarosa.gob.cl,sin registro,sin registro
+slepsantiagocentro.gob.cl,none,none
+sleptalagante.gob.cl,sin registro,sin registro
+sleptamarugal.gob.cl,none,none
+slepvaldivia.gob.cl,none,none
+slepvallecachapoal.gob.cl,sin registro,sin registro
+slepvallediguillin.gob.cl,none,none
+slepvalparaiso.gob.cl,sin registro,sin registro
+sma.gob.cl,reject,reject
+sml.gob.cl,sin registro,sin registro
+spensiones.cl,none,none
+ssarauco.cl,reject,reject
+ssbiobio.cl,reject,reject
+ssconcepcion.cl,reject,reject
+ssdefensa.cl,reject,reject
+ssdr.gob.cl,reject,reject
+ssffaa.gob.cl,sin registro,sin registro
+ssmaule.gob.cl,sin registro,sin registro
+ssmn.cl,sin registro,sin registro
+ssmso.cl,reject,reject
+ssosorno.cl,sin registro,sin registro
+sstalcahuano.cl,sin registro,sin registro
+ssvaldivia.cl,sin registro,sin registro
+ssvsa.cl,sin registro,sin registro
+subdere.cl,sin registro,sin registro
+subpesca.cl,sin registro,sin registro
+subprevenciondeldelito.gob.cl,sin registro,sin registro
+subrei.gob.cl,none,none
+subtel.gob.cl,quarantine,quarantine
+subtrans.gob.cl,quarantine,quarantine
+subturismo.gob.cl,sin registro,sin registro
+superdesalud.gob.cl,quarantine,quarantine
+supereduc.cl,none,none
+superir.gob.cl,sin registro,sin registro
+suseso.gob.cl,reject,reject
+talca.cl,reject,reject
+talcahuano.cl,reject,reject
+tdpi.cl,sin registro,sin registro
+temuco.cl,quarantine,quarantine
+teno.cl,sin registro,sin registro
+tgr.gob.cl,reject,reject
+tierramarilla.com,none,none
+tolten.cl,quarantine,quarantine
+tome.cl,quarantine,quarantine
+torax.cl,quarantine,quarantine
+tortel.cl,none,none
+trabajo.gob.cl,sin registro,sin registro
+uac.cl,sin registro,sin registro
+uach.cl,none,none
+uaf.cl,reject,reject
+uahurtado.cl,quarantine,quarantine
+uai.cl,quarantine,quarantine
+uandes.cl,quarantine,quarantine
+uantof.cl,quarantine,quarantine
+uautonoma.cl,quarantine,quarantine
+uaysen.cl,quarantine,quarantine
+ubiobio.cl,none,none
+ubo.cl,reject,reject
+uc.cl,quarantine,quarantine
+ucentral.cl,reject,reject
+uchile.cl,none,none
+ucm.cl,reject,reject
+ucn.cl,quarantine,quarantine
+ucsc.cl,none,none
+ucsh.cl,reject,reject
+uct.cl,quarantine,quarantine
+ucv.cl,quarantine,quarantine
+uda.cl,none,none
+udalba.cl,quarantine,quarantine
+udd.cl,quarantine,quarantine
+udec.cl,none,none
+udla.cl,quarantine,quarantine
+udp.cl,quarantine,quarantine
+ufro.cl,quarantine,quarantine
+ugm.cl,quarantine,quarantine
+ulagos.cl,none,none
+uleones.com,sin registro,sin registro
+umag.cl,reject,reject
+umayor.cl,quarantine,quarantine
+umce.cl,quarantine,quarantine
+umcervantes.cl,sin registro,sin registro
+unab.cl,quarantine,quarantine
+unach.cl,reject,reject
+unap.cl,none,none
+uniacc.cl,quarantine,quarantine
+uoh.cl,reject,reject
+upla.cl,sin registro,sin registro
+usach.cl,none,none
+usek.cl,none,none
+userena.cl,none,none
+usm.cl,none,none
+uss.cl,none,none
+uta.cl,none,none
+utalca.cl,quarantine,quarantine
+utem.cl,quarantine,quarantine
+uv.cl,none,none
+uvm.cl,quarantine,quarantine
+victoriachile.cl,quarantine,quarantine
+vilcun.cl,quarantine,quarantine
+villalegre.cl,reject,reject
+vitacura.cl,none,none
+yumbel.cl,none,none
+yungay.cl,reject,reject
